@@ -1,0 +1,1 @@
+Created this basic asteroid game on the CLI using Python. Learned a lot about creating different files to store constants and different classes. Combined everything in the main.py file and can execute through the CLI.
